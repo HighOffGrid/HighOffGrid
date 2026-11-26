@@ -1,103 +1,51 @@
-<h1 align="center">Iago Sena</h1>
+<h1 align="center">⚡ IAGO SENA | BACKEND DEVELOPER</h1>
+
+<p align="center"><b>Python · FastAPI · APIs REST</b></p>
+
 <p align="center">
-  Desenvolvedor Backend Júnior · Python · FastAPI · PostgreSQL · Redis · Docker
+  <img src="https://img.shields.io/badge/STATUS-ABERTO_A_VAGAS-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/FOCO-BACKEND_JÚNIOR-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/INGLÊS-AVANÇADO-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/📍-SALVADOR,_BA-lightgrey?style=flat-square" />
 </p>
+
+## 🎯 Missão
+Tecnólogo em Análise e Desenvolvimento de Sistemas. Construo APIs REST com autenticação JWT, isolamento de dados entre organizações, processamento assíncrono e testes automatizados. Busco minha primeira oportunidade como desenvolvedor backend júnior.
+
+## 🧰 Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,redis,docker,git,githubactions,postman" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Alembic-555555?style=flat-square" />
+</p>
+
+**Frontend (em evolução):**
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,vite,html,css" />
+</p>
+
+## 🗂️ Projetos principais
+- 🏢 **[TeamHub SaaS API](https://github.com/HighOffGrid/TeamHub-Saas)**: gestão de equipes multi-tenant com JWT, rate limiting em Redis, auditoria assíncrona com Celery, testes de autorização, pytest e CI no GitHub Actions. [Demo](https://teamhub-saas.onrender.com/docs)
+- 🔐 **[FastAPI Auth Service](https://github.com/HighOffGrid/fastapi-auth-service)**: JWT, refresh tokens, PostgreSQL e Alembic.
+- 🛒 **[FastAPI E-commerce API](https://github.com/HighOffGrid/fastapi-ecommerce-api)**: catálogo, pedidos e autenticação JWT.
+- 🔗 **[URL Shortener API](https://github.com/HighOffGrid/fastapi-url-shortener-api)**: PostgreSQL, Redis e Docker.
+
+## 🚧 Em construção
+- Frontend em React para o TeamHub (login, dashboard e projetos).
+- Estudo do OWASP API Security Top 10 aplicado ao TeamHub.
+
+## 📊 Atividade
 <p align="center">
-  📍 Salvador, BA &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/iago-sena-5a5690317">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:iagosena.c@hotmail.com">E-mail</a>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=HighOffGrid&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HighOffGrid&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## Sobre mim
-
-Sou formado em Análise e Desenvolvimento de Sistemas pela Universidade Estácio e construo APIs REST com Python e FastAPI focadas em segurança, testes automatizados e ambientes reproduzíveis com Docker.
-
-Meus projetos cobrem arquitetura multi-tenant, autenticação JWT com refresh tokens, bancos relacionais com PostgreSQL, cache e rate limiting com Redis, filas assíncronas com Celery e pipelines de CI com GitHub Actions. Também tenho inglês avançado e estou desenvolvendo interfaces web com React para entregar soluções full-stack.
-
-**Buscando minha primeira oportunidade** como Desenvolvedor Backend Júnior ou Full-Stack Júnior.
-
----
-
-## Stack
-
-| Área | Tecnologias |
-|---|---|
-| Linguagem | Python |
-| Framework | FastAPI, Pydantic |
-| Banco de dados | PostgreSQL, SQLAlchemy, Alembic |
-| Cache e Filas | Redis, Celery |
-| Autenticação e Segurança | JWT, refresh tokens, bcrypt/passlib, OWASP API Top 10 |
-| Testes e CI | pytest, GitHub Actions |
-| Infraestrutura | Docker, Docker Compose |
-| Ferramentas | Git, GitHub, VS Code, Postman |
-
----
-
-## Projetos em destaque
-
-### 🏢 TeamHub SaaS
-API SaaS **multi-tenant** para gestão de equipes com organizações, projetos e tarefas isolados por tenant.
-
-- Autenticação JWT e isolamento de dados por organização
-- Rate limiting com Redis e tarefas assíncronas com Celery
-- Migrações com Alembic, testes automatizados com pytest e CI no GitHub Actions
-
-**Stack:** FastAPI · PostgreSQL · Redis · Celery · Docker · pytest  
-🔗 [Repositório](https://github.com/HighOffGrid/TeamHub-Saas) · [Demo (Swagger)](https://teamhub-saas.onrender.com/docs)
-
----
-
-### 🔐 FastAPI Auth Service
-Serviço de autenticação reutilizável pronto para integração com outras APIs.
-
-- Login com JWT e rotação de refresh tokens gerenciados via Redis
-- Persistência em PostgreSQL com SQLAlchemy e migrações com Alembic
-- Ambiente completo em Docker Compose
-
-**Stack:** FastAPI · PostgreSQL · SQLAlchemy · Redis · Docker  
-🔗 [Repositório](https://github.com/HighOffGrid/fastapi-auth-service)
-
----
-
-### 🛒 FastAPI E-commerce API
-API REST para fluxo de usuários, catálogo de produtos e gestão de pedidos.
-
-- Cadastro e autenticação de usuários com JWT
-- Gestão de produtos e criação/consulta de pedidos
-- Persistência em PostgreSQL com migrações Alembic
-
-**Stack:** FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker  
-🔗 [Repositório](https://github.com/HighOffGrid/fastapi-ecommerce-api)
-
----
-
-### 🔗 FastAPI URL Shortener API
-Encurtador de URLs com camada de cache em Redis para acelerar redirecionamentos.
-
-- Criação e redirecionamento de links curtos
-- Persistência em PostgreSQL e cache com Redis
-
-**Stack:** FastAPI · PostgreSQL · Redis · Docker  
-🔗 [Repositório](https://github.com/HighOffGrid/fastapi-url-shortener-api)
-
----
-
-## Em construção
-
-- 🎨 **Frontend React + TypeScript para o TeamHub SaaS** — dashboard com autenticação, organizações, projetos, tarefas e notificações em tempo real.
-
----
-
-## Formação e Idiomas
-
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — Universidade Estácio (concluído em junho de 2026)
-- **Idiomas:** Português (Nativo) · Inglês (Avançado)
-
----
-
-## Contato
-
-- LinkedIn: [iago-sena](https://www.linkedin.com/in/iago-sena-5a5690317)
-- E-mail: iagosena.c@hotmail.com
+## 🤝 Contato
+<p>
+  <a href="https://www.linkedin.com/in/iago-sena-5a5690317"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:iagosena.c@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
