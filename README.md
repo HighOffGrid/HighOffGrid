@@ -33,7 +33,7 @@
 
 Desenvolvo APIs REST robustas e prontas para produção com **FastAPI**, **PostgreSQL**, **Redis** e **Celery**, aplicando controle de acesso rigoroso, isolamento de dados multi-tenant e processamento assíncrono.
 
-Atualmente construindo a camada frontend do **TeamHub** em React e aprofundando práticas de segurança baseadas no **OWASP API Security Top 10**.
+Construí a camada frontend do **TeamHub** em React e TypeScript, já publicada em produção, e agora aprofundo práticas de segurança baseadas no **OWASP API Security Top 10**.
 
 Busco minha primeira oportunidade profissional como **Desenvolvedor Backend Júnior**.
 
@@ -42,29 +42,35 @@ Busco minha primeira oportunidade profissional como **Desenvolvedor Backend Jún
 ### 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,redis,docker,git,githubactions,postman" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,redis,docker,git,githubactions,postman,react,ts,tailwind,vercel" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Celery-000000?style=flat-square&logo=celery&logoColor=white" />
   <img src="https://img.shields.io/badge/pytest-000000?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLModel-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/SQLAlchemy-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/Alembic-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/Docker_Compose-000000?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" />
 </p>
 
 ---
 
 ### 🏢 Featured Project
 
-#### **[TeamHub SaaS API](https://github.com/HighOffGrid/TeamHub-Saas)** · [Live Demo](https://teamhub-saas.onrender.com/docs)
-Plataforma multi-tenant de gestão de equipes e projetos.
+#### **TeamHub SaaS** · [Live Demo](https://teamhub-frontend-pi.vercel.app) · [API Docs](https://teamhub-saas.onrender.com/docs)
+Plataforma full-stack e multi-tenant de gestão de equipes e projetos.
 
+- **Repositórios:** [Backend (FastAPI)](https://github.com/HighOffGrid/TeamHub-Saas) · [Frontend (React + TypeScript)](https://github.com/HighOffGrid/TeamHub-FrontEnd)
+- **Full-Stack em produção:** frontend em React e TypeScript na Vercel, consumindo a API FastAPI publicada no Render com PostgreSQL.
 - **Arquitetura Multi-Tenant:** isolamento estrito de dados entre organizações via memberships e validação de escopo.
-- **Processamento Assíncrono:** registro de auditoria desacoplado com **Celery** e **Redis**.
+- **Processamento Assíncrono:** registro de auditoria desacoplado com **Celery** e **Redis** (worker executado via Docker Compose).
 - **Segurança & Resiliência:** rate limiting em endpoints sensíveis e controle de acesso rigoroso em nível de rota.
 - **Qualidade & CI:** suíte automatizada com **pytest** cobrindo cenários de autorização e proteção de dados, integrada a pipeline no **GitHub Actions**.
-- **Em andamento:** SPA em React integrada consumindo os endpoints da API.
+- **Em andamento:** auditoria da API com base no OWASP API Security Top 10.
+
+> A demo usa serviços gratuitos: a primeira requisição pode levar alguns segundos para a instância iniciar.
 
 ---
 
